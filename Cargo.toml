@@ -1,0 +1,17 @@
+[package]
+name = "tomd"
+version = "0.1.0"
+edition = "2024"
+description = "To Markdown — convert HTML (URL, file, stdin) to Markdown using kreuzberg"
+
+[dependencies]
+html-to-markdown-rs = { git = "https://github.com/n-b-ops/html-to-markdown.git", rev = "66ec0228148d90d57324851d385117526eda7151" }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "blocking", "gzip"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+url = "2"
+regex = "1"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
